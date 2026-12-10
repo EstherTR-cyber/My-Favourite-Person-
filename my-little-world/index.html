@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Little World of Us ❤️</title>
+<meta name="theme-color" content="#fff1f3">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts" id="hearts" aria-hidden="true"></div>
+
+<!-- WELCOME -->
+<header class="welcome" id="welcome">
+  <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+  <div class="big-heart" aria-hidden="true"></div>
+  <p class="script small">A Little World of Us ❤️</p>
+  <h1 class="script">Hey, My Favourite Person!</h1>
+  <p class="sub">I made this little place just for you. Every little detail comes with a special thought.</p>
+  <button class="btn" id="openWorld">Open My Little World ❤️</button>
+</header>
+
+<main id="main">
+
+  <!-- GALLERY -->
+  <section class="section" id="gallery">
+    <h2 class="script">Little Moments of Us</h2>
+    <p class="lead">Tap any photo to see it bigger.</p>
+    <div class="grid">
+      <figure class="card"><img src="images/photo1.jpg" alt="Our photo 1" loading="lazy"><figcaption>Every moment with you becomes a beautiful memory. ❤️ one</figcaption></figure>
+      <figure class="card"><img src="images/photo2.jpg" alt="Our photo 2" loading="lazy"><figcaption>My heart chooses you Achacha 💕two</figcaption></figure>
+      <figure class="card"><img src="images/photo3.jpg" alt="Our photo 3" loading="lazy"><figcaption>Some moments are special, simply because you are with me 🥰</figcaption></figure>
+      <figure class="card"><img src="images/photo4.jpg" alt="Our photo 4" loading="lazy"><figcaption>My favourite place will always be beside you ❤️‍🩹</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- LETTER -->
+  <section class="section" id="letterSection">
+    <h2 class="script">A Little Letter For You 💌</h2>
+    <div class="envelope" id="envelope" aria-hidden="true">
+      <div class="env-back"></div>
+      <div class="env-flap"></div>
+      <div class="env-front"></div>
+      <div class="env-seal">❤️</div>
+    </div>
+    <button class="btn" id="readLetter" aria-expanded="false" aria-controls="letterWrap">Read My Letter</button>
+    <div class="letter-wrap" id="letterWrap">
+      <div class="letter-inner">
+        <article class="letter" id="letter"></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GIFT -->
+  <section class="section" id="giftSection">
+    <h2 class="script">One Little Surprise For You Achachaa!</h2>
+    <div class="gift" id="gift" aria-hidden="true">
+      <div class="gift-lid"><span class="bow"></span></div>
+      <div class="gift-box"></div>
+    </div>
+    <button class="btn" id="openGift">Open Your Surprise 🎁</button>
+    <p class="gift-message script" id="giftMessage" aria-live="polite"></p>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Made with love, just for you. <span class="beat">❤️</span></p>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <figure>
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
